@@ -1,6 +1,5 @@
 *.twbx
 *.hyper
 *.pdf
-*.csv
 .DS_Store
 __pycache__/
